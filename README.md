@@ -17,7 +17,7 @@ Tecno Spark 10C KI5k (Unisoc T606 / UMS9230, UFS), stock build `KI5k-F065ABCDEAg
 - A full backup of your data
 
 ## 1. Unlock the bootloader
-1. Install the SPRD driver (see [unisoc-tools](unisoc-tools/)). Run `MRST_Loader_UniSoc.exe` **first**, then the main MRST exe.
+1. Install the SPRD driver (Grab it from the releases page). Run `MRST_Loader_UniSoc.exe` **first**, then the main MRST exe.
 2. Select the chip **Tiger_T606_64 / UMS9230-AA**. Do **not** pick T616.
 3. FDL1 base `0x65000800`, FDL2 base `0x9EFFFE00`.
 4. TODO: exact MRST unlock steps.
