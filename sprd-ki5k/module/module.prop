@@ -1,0 +1,6 @@
+id=sprd_utilities
+name=sprd utilities
+version=1.9.1
+versionCode=11
+author=Mohammad
+description=Unisoc (SPRD) toolkit for the Tecno Spark 10C: IMS/VoLTE incoming call patch with VoLTE badge, codec2 mremap seccomp fix, Sprd_batt (real battery capacity) and mali_fb_fix (Vulkan renderer for the Facebook app only).

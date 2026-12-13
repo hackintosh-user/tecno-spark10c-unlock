@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="acc_desc">Draws the VoLTE badge next to the status bar icons, including on the lockscreen. It only reads where the status bar icons are, nothing else on your screen.</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="drawable" name="ic_call" id="0x7f020000" />
+    <public type="drawable" name="ic_call_status" id="0x7f020001" />
+    <public type="drawable" name="ic_end" id="0x7f020002" />
+    <public type="drawable" name="ic_launcher_bg" id="0x7f020003" />
+    <public type="drawable" name="ic_launcher_fg" id="0x7f020004" />
+    <public type="drawable" name="ic_mic" id="0x7f020005" />
+    <public type="drawable" name="ic_mic_off" id="0x7f020006" />
+    <public type="drawable" name="ic_person" id="0x7f020007" />
+    <public type="drawable" name="ic_speaker" id="0x7f020008" />
+    <public type="drawable" name="ic_volte_status" id="0x7f020009" />
+    <public type="mipmap" name="ic_launcher" id="0x7f030000" />
+    <public type="xml" name="badge_acc" id="0x7f040000" />
+    <public type="string" name="acc_desc" id="0x7f050000" />
+</resources>
